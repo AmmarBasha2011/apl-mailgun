@@ -62,8 +62,8 @@
  ],
  "dropped_syntax": [],
  "dropped_unresolved": [],
- "names_preserved": 413,
- "names_added": 13,
+ "names_preserved": 426,
+ "names_added": 0,
  "names_published_name_taken": [],
  "func_items": {
   "ميلجون_أنواع_دومين_إعداد": "mailgun.types.DomainConfig",
@@ -508,10 +508,10 @@
  },
  "path_delta_by_root": {
   "mailgun": {
-   "added": 13,
-   "removed": 53
+   "added": 0,
+   "removed": 0
   }
  },
- "words_before": 466,
+ "words_before": 426,
  "words_after": 426
 }
