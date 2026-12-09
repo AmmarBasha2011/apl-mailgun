@@ -1,20 +1,20 @@
 {
-  "name": "mailgun",
-  "package": "mailgun",
-  "version": "1.0.0",
-  "title": "مكتبة mailgun — مكتبة mailgun للغة APL للغة APL",
-  "description": "مكتبة mailgun للغة APL. كلمات عربية للغة APL تلف حزمة mailgun.",
-  "entry": "mailgun_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mailgun"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mailgun"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mailgun"
+ "name": "mailgun",
+ "package": "mailgun",
+ "version": "1.0.0",
+ "title": "مكتبة mailgun للغة APL",
+ "description": "مكتبة mailgun للغة APL. كلمات عربية للغة APL تلف حزمة mailgun.",
+ "entry": "mailgun_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mailgun"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mailgun"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mailgun"
 }
