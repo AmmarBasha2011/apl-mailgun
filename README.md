@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة mailgun للغة APL
 
 مكتبة mailgun للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mailgun`.
